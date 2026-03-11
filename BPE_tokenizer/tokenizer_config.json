@@ -1,0 +1,10 @@
+{
+  "vocab_size": 32000,
+  "merges_count": 31961,
+  "special_tokens": {
+    "unk_token": "[UNK]",
+    "pad_token": "[PAD]",
+    "bos_token": "[BOS]",
+    "eos_token": "[EOS]"
+  }
+}

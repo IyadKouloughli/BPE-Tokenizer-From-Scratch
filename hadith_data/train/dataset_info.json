@@ -1,0 +1,90 @@
+{
+  "builder_name": "json",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "hadith_datasets",
+  "dataset_size": 59029687,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/meeAtif/hadith_datasets@cd62605e4fef3c46968a5f9fdcccbbbffdf631b5/Jami` at-Tirmidhi.json": {
+      "num_bytes": 9453547,
+      "checksum": null
+    },
+    "hf://datasets/meeAtif/hadith_datasets@cd62605e4fef3c46968a5f9fdcccbbbffdf631b5/Sahih Muslim.json": {
+      "num_bytes": 14823053,
+      "checksum": null
+    },
+    "hf://datasets/meeAtif/hadith_datasets@cd62605e4fef3c46968a5f9fdcccbbbffdf631b5/Sahih al-Bukhari.json": {
+      "num_bytes": 16163964,
+      "checksum": null
+    },
+    "hf://datasets/meeAtif/hadith_datasets@cd62605e4fef3c46968a5f9fdcccbbbffdf631b5/Sunan Abi Dawud.json": {
+      "num_bytes": 9856121,
+      "checksum": null
+    },
+    "hf://datasets/meeAtif/hadith_datasets@cd62605e4fef3c46968a5f9fdcccbbbffdf631b5/Sunan Ibn Majah.json": {
+      "num_bytes": 6898152,
+      "checksum": null
+    },
+    "hf://datasets/meeAtif/hadith_datasets@cd62605e4fef3c46968a5f9fdcccbbbffdf631b5/Sunan an-Nasa'i.json": {
+      "num_bytes": 10110800,
+      "checksum": null
+    }
+  },
+  "download_size": 67305637,
+  "features": {
+    "Book": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Chapter_Number": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "Chapter_Title_Arabic": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Chapter_Title_English": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Arabic_Text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "English_Text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Grade": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Reference": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "In-book reference": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 126335324,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 59029687,
+      "num_examples": 33738,
+      "dataset_name": "hadith_datasets"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

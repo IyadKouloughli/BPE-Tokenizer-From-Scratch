@@ -1,0 +1,22 @@
+===========================================================================
+  HADITH DATASET — BPE TOKENIZER EVALUATION REPORT
+===========================================================================
+
+  METRICS
+  -------
+  Fertility        = total tokens / total words
+                     Lower is better — fewer subword splits per word.
+
+  Compression Ratio= total chars (excl. spaces) / total tokens
+                     Higher is better — each token covers more characters.
+
+  OOV Rate         = [UNK] tokens / total tokens  (%)
+                     Lower is better — fewer unknown words in vocabulary.
+
+---------------------------------------------------------------------------
+  Variant         VocabSize  Fertility  Compression  OOV Rate (%)
+---------------------------------------------------------------------------
+  CustomBPE          31,999     1.6230       2.3637       0.0000%
+---------------------------------------------------------------------------
+
+===========================================================================
